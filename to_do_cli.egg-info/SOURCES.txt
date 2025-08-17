@@ -1,0 +1,8 @@
+setup.py
+to_do_cli.egg-info/PKG-INFO
+to_do_cli.egg-info/SOURCES.txt
+to_do_cli.egg-info/dependency_links.txt
+to_do_cli.egg-info/entry_points.txt
+to_do_cli.egg-info/top_level.txt
+todo/__init__.py
+todo/cli.py
