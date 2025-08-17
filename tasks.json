@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "task": "Do one Dsa Sum Daily",
+    "done": false,
+    "created_at": "2025-08-17 , 23:06:20"
+  },
+  {
+    "id": 2,
+    "task": "Apply for One job on linkedin",
+    "done": false,
+    "created_at": "2025-08-17 , 23:13:00"
+  },
+  {
+    "id": 3,
+    "task": "Work on a new proj to learn something new / strngthen your resume",
+    "done": false,
+    "created_at": "2025-08-17 , 23:13:27"
+  }
+]
